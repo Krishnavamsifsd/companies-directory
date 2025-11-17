@@ -1,0 +1,47 @@
+{
+  "companies": [
+    { "id": 1,  "name": "AquaSoft Solutions",     "location": "Bengaluru",  "industry": "SaaS",           "employees": 120 },
+    { "id": 2,  "name": "BrightFoods Pvt Ltd",    "location": "Hyderabad",  "industry": "FoodTech",       "employees": 50 },
+    { "id": 3,  "name": "CloudNova Systems",      "location": "Mumbai",     "industry": "Cloud",          "employees": 300 },
+    { "id": 4,  "name": "DataPulse Analytics",    "location": "Bengaluru",  "industry": "Analytics",      "employees": 80 },
+    { "id": 5,  "name": "EcoMobility Services",   "location": "Pune",       "industry": "Mobility",       "employees": 40 },
+    { "id": 6,  "name": "FinEdge Finance",        "location": "Chennai",    "industry": "Fintech",        "employees": 200 },
+    { "id": 7,  "name": "GreenWorks Tech",        "location": "Bengaluru",  "industry": "Sustainability", "employees": 25 },
+    { "id": 8,  "name": "HealthBridge Labs",      "location": "Delhi",      "industry": "Healthcare",     "employees": 150 },
+    { "id": 9,  "name": "IOTrix Innovations",     "location": "Hyderabad",  "industry": "IoT",            "employees": 60 },
+    { "id": 10, "name": "Jumpstart Edutech",      "location": "Mumbai",     "industry": "EdTech",         "employees": 90 },
+
+    { "id": 11, "name": "Keystone BioLabs",       "location": "Pune",       "industry": "Biotech",        "employees": 45 },
+    { "id": 12, "name": "Lumenix Software",       "location": "Chennai",    "industry": "SaaS",           "employees": 110 },
+    { "id": 13, "name": "NovaScale Digital",      "location": "Bengaluru",  "industry": "SaaS",           "employees": 70 },
+    { "id": 14, "name": "Oceanic AI Research",    "location": "Pune",       "industry": "AI",             "employees": 130 },
+    { "id": 15, "name": "PeakAnalytics Pvt Ltd",  "location": "Mumbai",     "industry": "Analytics",      "employees": 220 },
+    { "id": 16, "name": "QuickMart Retail",       "location": "Chennai",    "industry": "E-Commerce",     "employees": 85 },
+    { "id": 17, "name": "RiseUp Energy",          "location": "Delhi",      "industry": "Energy",         "employees": 300 },
+    { "id": 18, "name": "SmartGrid Telecom",      "location": "Hyderabad",  "industry": "Telecom",        "employees": 180 },
+    { "id": 19, "name": "TaskHive Technologies",  "location": "Bengaluru",  "industry": "Marketplace",    "employees": 55 },
+    { "id": 20, "name": "UrbanLink Transport",    "location": "Delhi",      "industry": "Transport",      "employees": 140 },
+
+    { "id": 21, "name": "VisionCraft Media",      "location": "Mumbai",     "industry": "Media",          "employees": 75 },
+    { "id": 22, "name": "WaveNet Security",       "location": "Hyderabad",  "industry": "Cybersecurity",  "employees": 95 },
+    { "id": 23, "name": "Xenon Robotics",         "location": "Chennai",    "industry": "Robotics",       "employees": 160 },
+    { "id": 24, "name": "YottaCore Systems",      "location": "Pune",       "industry": "Cloud",          "employees": 210 },
+    { "id": 25, "name": "ZenCart Commerce",       "location": "Bengaluru",  "industry": "E-Commerce",     "employees": 115 },
+    { "id": 26, "name": "AstraPay Fintech",       "location": "Mumbai",     "industry": "Fintech",        "employees": 190 },
+    { "id": 27, "name": "ByteForge Solutions",    "location": "Pune",       "industry": "Software",       "employees": 75 },
+    { "id": 28, "name": "CryptoNest Labs",        "location": "Hyderabad",  "industry": "Blockchain",     "employees": 45 },
+    { "id": 29, "name": "DevSync Studios",        "location": "Chennai",    "industry": "Software",       "employees": 55 },
+    { "id": 30, "name": "EcoFresh Organics",      "location": "Delhi",      "industry": "FoodTech",       "employees": 65 },
+
+    { "id": 31, "name": "FlowAI Automation",       "location": "Bengaluru",  "industry": "AI",             "employees": 130 },
+    { "id": 32, "name": "GlowKart Essentials",     "location": "Mumbai",     "industry": "E-Commerce",     "employees": 90 },
+    { "id": 33, "name": "HyperLoop Logistics",     "location": "Hyderabad",  "industry": "Logistics",      "employees": 170 },
+    { "id": 34, "name": "InsightEdge Research",    "location": "Pune",       "industry": "Analytics",      "employees": 210 },
+    { "id": 35, "name": "JetStream Airlines",      "location": "Delhi",      "industry": "Aviation",       "employees": 400 },
+    { "id": 36, "name": "KraftWorks Manufacturing","location": "Chennai",    "industry": "Manufacturing",  "employees": 250 },
+    { "id": 37, "name": "LogiChain Supply Co",     "location": "Hyderabad",  "industry": "Supply Chain",   "employees": 180 },
+    { "id": 38, "name": "MedicoPlus Healthcare",   "location": "Mumbai",     "industry": "Healthcare",     "employees": 320 },
+    { "id": 39, "name": "NeuraTech AI",            "location": "Bengaluru",  "industry": "AI",             "employees": 150 },
+    { "id": 40, "name": "OmniStore Retail",        "location": "Delhi",      "industry": "Retail",         "employees": 95 }
+  ]
+}
